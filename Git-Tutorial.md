@@ -39,6 +39,7 @@ resolve - resolve merge conflicts by manually specifying which changes are corre
 
 # Command line commands
 
+```
 // Initialize a local directory with a remote git repository
 git clone
 
@@ -95,3 +96,4 @@ git pull
 git checkout my_already_existent_branch_name
 git merge master
 (May need to resolve merge conflicts if pending commits to my_already_existent_branch_name)
+```
