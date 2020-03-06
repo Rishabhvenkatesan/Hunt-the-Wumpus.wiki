@@ -23,9 +23,9 @@ Clicking he 'Commit...' button will pop open a 'Git Staging' tab. This view show
 ![Stage](https://user-images.githubusercontent.com/6408603/76057777-53aa6900-5f2f-11ea-8abd-bd64ab5b99c1.png)
 
 <br/>
-To get new commits from the remote repository just use the 'Pull' option. This is found by right-clicking on the repository in the 'Git Repositories' tab and clicking 'Pull'. Make sure you revert or commit[^1] your changes, otherwise the operation will fail telling you to do so.
+To get new commits from the remote repository just use the 'Pull' option. This is found by right-clicking on the repository in the 'Git Repositories' tab and clicking 'Pull'. Make sure you revert or commit* your changes, otherwise the operation will fail telling you to do so.
 <br/>
 
 ![Pull](https://user-images.githubusercontent.com/6408603/76059684-61162200-5f34-11ea-8ec9-f77694b40957.png)
 
-[^1] You may also *stash* your changes, which isn't difficult but isn't part of basic workflow. It's easiest just to revert or commit changes.
+*You may also *stash* your changes, which isn't difficult but isn't part of basic workflow. It's easiest just to revert or commit changes.
