@@ -55,10 +55,10 @@ git branch
 git add
 git commit
 git push
-
+```
 
 # Common workflows
-
+```
 // Clone a repository
 git clone
 
