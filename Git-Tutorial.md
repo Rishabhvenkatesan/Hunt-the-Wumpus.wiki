@@ -1,22 +1,39 @@
 # Definitions
 
 repository/repo - a collection of files, usually encapsulated within a single root directory
+
 local - happening on your computer
+
 remote - a git server (denoted by a given name & URL - 'origin' is the default name)
+
 branch - a sequential set of commits (default is 'master'); can diverge from other branches at some commit its history
+
 clone - initialize a local repository by pulling changes from a remote git repository
+
 changelist - the current set of file adds, deletes, and modifies in a local git repository
+
 unstaged changes - changes which haven't been added to the changelist
+
 staged changes - changes which have been added to the changelist
+
 stage - the act of moving a file into the changelist
+
 commit (verb) - package files in the changelist into a single, indivisible 'commit'
+
 commit (noun) - a packaged set of file changes - which now acts as a unit of change instead of individual changes to files
+
 push - pushing local commits to the remote git repository
+
 history - the full set of commits which compose the current state of git repository files
+
 head - most recent commit in a git repository
+
 diff - visualization of the differences between an old and newer versions of a file
+
 merge - pulling commits from the server and updating your local repository with them
+
 merge conflict - when file changes in a commit from the server contradict file changes in local commits
+
 resolve - resolve merge conflicts by manually specifying which changes are correct
 
 
